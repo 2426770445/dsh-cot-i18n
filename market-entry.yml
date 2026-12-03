@@ -1,7 +1,7 @@
-url: https://github.com/Ebony-Vinyl/dsh-cot-i18n
-name: Ebony-Vinyl/dsh-cot-i18n
+url: https://github.com/2426770445/dsh-cot-i18n
+name: 2426770445/dsh-cot-i18n
 category: ui
 description:
   en: Translates the expanded reasoning text into Chinese or another target language in place, with a toggle back to the original.
   zh: 把展开的思考正文就地翻译成中文或其他目标语言，并可随时切回原文。
-icon: https://raw.githubusercontent.com/Ebony-Vinyl/dsh-cot-i18n/main/assets/icon-512.png
+icon: https://raw.githubusercontent.com/2426770445/dsh-cot-i18n/main/assets/icon-512.png

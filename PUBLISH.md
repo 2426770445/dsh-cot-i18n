@@ -13,18 +13,18 @@
 | `gh`（可选） | 本机没有，装不装都行；下面的命令用网页操作代替 |
 | npm 账号（可选） | 不发 npm 也能收录，只是没有下载量数字 |
 
-把下面所有 `Ebony-Vinyl` 换成你的 GitHub 用户名：
+把下面所有 `2426770445` 换成你的 GitHub 用户名：
 
 ```powershell
-$owner = "Ebony-Vinyl"
+$owner = "2426770445"
 $pkg   = "E:\DSHSmallTalk\dsh-cot-i18n"
 ```
 
 需要改的地方（一共 5 处，全在 `package.json` 和 `market-entry.yml`）：
 
 ```powershell
-(Get-Content "$pkg\package.json" -Raw) -replace 'Ebony-Vinyl', $owner | Set-Content "$pkg\package.json" -NoNewline -Encoding utf8
-(Get-Content "$pkg\market-entry.yml" -Raw) -replace 'Ebony-Vinyl', $owner | Set-Content "$pkg\market-entry.yml" -NoNewline -Encoding utf8
+(Get-Content "$pkg\package.json" -Raw) -replace '2426770445', $owner | Set-Content "$pkg\package.json" -NoNewline -Encoding utf8
+(Get-Content "$pkg\market-entry.yml" -Raw) -replace '2426770445', $owner | Set-Content "$pkg\market-entry.yml" -NoNewline -Encoding utf8
 ```
 
 ---
@@ -69,7 +69,7 @@ $pnpm = "D:\DeepSeek Harness\resources\runtime\primary-runtime\dependencies\pnpm
 条目里的 `tarball:` 用**钉住 tag** 的写法，文件名带版本号在钉 tag 时是正常做法：
 
 ```yaml
-tarball: https://github.com/Ebony-Vinyl/dsh-cot-i18n/releases/download/v1.0.0/dsh-cot-i18n-1.0.0.tgz
+tarball: https://github.com/2426770445/dsh-cot-i18n/releases/download/v1.0.0/dsh-cot-i18n-1.0.0.tgz
 ```
 
 （若用 `releases/latest/download/`，附件名必须**不带版本号**，否则下次发版就 404。）
@@ -127,7 +127,7 @@ $node   = "C:\Program Files\nodejs\node.exe"
 市场列表在 `awesome-dsh-plugin/awesome-dsh-plugin` 仓库，**一个插件一个 YAML**，文件名由 url 推出：
 
 ```
-data/plugins/Ebony-Vinyl__dsh-cot-i18n.yml
+data/plugins/2426770445__dsh-cot-i18n.yml
 ```
 
 内容就是本目录的 `market-entry.yml`（把占位替换掉）。字段规则：

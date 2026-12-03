@@ -38,11 +38,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Ebony-Vinyl/dsh-cot-i18n"
+    "url": "https://github.com/2426770445/dsh-cot-i18n"
   },
-  "homepage": "https://github.com/Ebony-Vinyl/dsh-cot-i18n#readme",
+  "homepage": "https://github.com/2426770445/dsh-cot-i18n#readme",
   "bugs": {
-    "url": "https://github.com/Ebony-Vinyl/dsh-cot-i18n/issues"
+    "url": "https://github.com/2426770445/dsh-cot-i18n/issues"
   },
   "dsh": {
     "displayName": "思考翻译 / Thinking Translator",
@@ -50,8 +50,8 @@
     "engines": {
       "dsh": ">=0.2.0-rc.2 <0.3.0"
     },
-    "homepage": "https://github.com/Ebony-Vinyl/dsh-cot-i18n",
-    "repository": "https://github.com/Ebony-Vinyl/dsh-cot-i18n",
+    "homepage": "https://github.com/2426770445/dsh-cot-i18n",
+    "repository": "https://github.com/2426770445/dsh-cot-i18n",
     "bundle": {
       "patch": "./cordis.patch.yml"
     },

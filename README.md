@@ -37,7 +37,7 @@ Thinking ▸ The user wants a SQL migration that keeps the old index usable …
 dsh plugin --profile web add dsh-cot-i18n
 
 # from a git checkout
-dsh plugin --profile web add github:Ebony-Vinyl/dsh-cot-i18n
+dsh plugin --profile web add github:2426770445/dsh-cot-i18n
 
 # from a local directory (development)
 dsh plugin --profile web add link:/absolute/path/to/dsh-cot-i18n
